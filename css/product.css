@@ -1,0 +1,264 @@
+.remah {
+  margin-bottom: 24px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.remah a {
+  color: var(--emerald);
+  text-decoration: none;
+}
+
+.remah a:hover {
+  text-decoration: underline;
+}
+
+.detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 50px;
+  align-items: start;
+}
+
+/* ===== Galeri ===== */
+.galeri-utama {
+  position: relative;
+  background: var(--emerald-light);
+}
+
+.galeri-utama img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  color: var(--emerald);
+}
+
+.galeri-thumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.galeri-thumb img {
+  width: 72px;
+  height: 92px;
+  object-fit: cover;
+  background: var(--emerald-light);
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.galeri-thumb img.aktif {
+  border-color: var(--emerald);
+}
+
+/* ===== Informasi produk ===== */
+.info-produk h1 {
+  margin: 6px 0 12px;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 42px;
+  line-height: 1.15;
+  color: var(--ink);
+}
+
+.harga-detail {
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--emerald);
+}
+
+.harga-detail .harga-lama {
+  font-size: 16px;
+}
+
+.diskon {
+  margin-left: 10px;
+  padding: 2px 8px;
+  background: var(--gold);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  vertical-align: middle;
+}
+
+.stok {
+  margin: 10px 0;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.stok.ok { color: var(--emerald); }
+.stok.menipis { color: #a05a00; }
+.stok.habis { color: #b3261e; }
+
+.deskripsi {
+  margin: 18px 0 8px;
+  line-height: 1.8;
+  color: #3b4a43;
+}
+
+.catatan-kain {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.label-opsi {
+  display: block;
+  margin: 24px 0 8px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.ukuran-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ukuran-btn {
+  min-width: 52px;
+  padding: 10px 16px;
+  background: #ffffff;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  font-family: var(--sans);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.ukuran-btn:hover {
+  border-color: var(--emerald);
+}
+
+.ukuran-btn.aktif {
+  background: var(--emerald);
+  border-color: var(--emerald);
+  color: #ffffff;
+}
+
+.catatan-custom {
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.beli-baris {
+  display: flex;
+  gap: 12px;
+}
+
+.qty-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--line);
+}
+
+.qty-box button {
+  width: 42px;
+  height: 100%;
+  background: #ffffff;
+  border: none;
+  font-size: 18px;
+  color: var(--emerald-dark);
+  cursor: pointer;
+}
+
+.qty-box button:hover {
+  background: var(--emerald-light);
+}
+
+.qty-box span {
+  min-width: 40px;
+  text-align: center;
+}
+
+.btn-beli {
+  flex: 1;
+  padding: 15px;
+  background: var(--emerald);
+  color: #ffffff;
+  border: 1px solid var(--emerald);
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-beli:hover {
+  background: var(--emerald-dark);
+}
+
+.btn-beli:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* ===== Produk terkait ===== */
+.terkait-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.mini-kartu {
+  display: block;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.mini-kartu:hover {
+  transform: translateY(-4px);
+  border-color: var(--emerald);
+  box-shadow: 0 10px 24px rgba(6, 70, 52, 0.14);
+}
+
+.mini-kartu img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  background: var(--emerald-light);
+}
+
+.mini-kartu span {
+  display: block;
+  padding: 10px 12px 0;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.mini-kartu b {
+  display: block;
+  padding: 0 12px 12px;
+  font-weight: 600;
+  color: var(--emerald);
+}
+
+@media (max-width: 800px) {
+  .detail {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .info-produk h1 {
+    font-size: 34px;
+  }
+}
+
+.galeri-utama img,
+.mini-kartu img {
+  aspect-ratio: 2 / 3;
+  object-position: center top;
+}

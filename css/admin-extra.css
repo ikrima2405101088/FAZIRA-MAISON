@@ -1,0 +1,177 @@
+/* ===== Perbaikan tabel pesanan ===== */
+.tbl-wide { min-width: 1000px; }
+.tbl .sub { display: block; font-size: 12px; color: var(--muted); }
+.tbl .daftar-item { margin: 0; padding: 0; list-style: none; }
+.tbl .daftar-item li { margin-bottom: 2px; }
+.status-select:disabled { opacity: 0.55; cursor: not-allowed; }
+
+/* ===== Label status ===== */
+.st-cancelled { color: #6b6b6b; background: #efefef; border-color: #d2d2d2; }
+.pay-paid { color: #064634; background: #cfeadf; border-color: #8fcab2; }
+.pay-unpaid { color: #8a6512; background: #fbf3dc; border-color: #e6cf8d; }
+
+/* ===== Kelola produk ===== */
+.prod-toolbar { margin-bottom: 12px; }
+
+.btn-admin {
+  padding: 12px 26px;
+  background: var(--emerald);
+  color: #ffffff;
+  border: 1px solid var(--emerald);
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.btn-admin:hover { background: var(--emerald-dark); }
+.btn-admin:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn-batal {
+  padding: 12px 26px;
+  background: #ffffff;
+  color: var(--emerald);
+  border: 1px solid var(--emerald);
+  font-family: var(--sans);
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.prod-note {
+  min-height: 20px;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.prod-form-wrap {
+  margin-bottom: 24px;
+  padding: 26px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--emerald);
+  box-shadow: 0 6px 20px rgba(6, 70, 52, 0.08);
+}
+
+.prod-form-wrap h3 {
+  margin-bottom: 16px;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 26px;
+  color: var(--emerald-dark);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 20px;
+}
+
+.form-grid .lebar { grid-column: 1 / -1; }
+
+.form-grid label,
+.form-grid .lbl {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.form-grid input[type="text"],
+.form-grid input[type="number"],
+.form-grid select,
+.form-grid textarea {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  font-family: var(--sans);
+  font-size: 14px;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+}
+
+.form-grid input:focus,
+.form-grid select:focus,
+.form-grid textarea:focus {
+  outline: none;
+  border-color: var(--emerald);
+}
+
+.cek-ukuran {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 6px;
+}
+
+.form-grid .cek-ukuran label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+}
+
+.cek-ukuran input { accent-color: var(--emerald); }
+
+.preview {
+  display: block;
+  width: 90px;
+  height: 120px;
+  margin-top: 10px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+}
+
+.prod-msg {
+  min-height: 20px;
+  margin: 12px 0 4px;
+  font-size: 13px;
+  color: #c62828;
+}
+
+.form-aksi { display: flex; gap: 12px; margin-top: 8px; }
+
+.thumb {
+  width: 48px;
+  height: 64px;
+  object-fit: cover;
+  object-position: center top;
+  background: var(--emerald-light);
+}
+
+.aksi { white-space: nowrap; }
+
+.btn-kecil {
+  padding: 6px 12px;
+  margin-right: 4px;
+  background: #ffffff;
+  color: var(--emerald);
+  border: 1px solid var(--emerald);
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.btn-kecil:hover { background: var(--emerald); color: #ffffff; }
+.btn-kecil.bahaya { color: #b3261e; border-color: #b3261e; }
+.btn-kecil.bahaya:hover { background: #b3261e; color: #ffffff; }
+
+.baris-nonaktif { opacity: 0.6; }
+.stok-rendah { color: #b3261e; font-weight: 600; }
+
+@media (max-width: 700px) {
+  .form-grid { grid-template-columns: 1fr; }
+}

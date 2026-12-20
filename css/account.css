@@ -1,0 +1,387 @@
+@import url("admin-extra.css");
+
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 70px 30px 90px;
+}
+
+.page h2 {
+  margin-top: 60px;
+}
+
+.page h2:first-child {
+  margin-top: 0;
+}
+
+/* ===== Profil ===== */
+.profile-card {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  flex-wrap: wrap;
+  padding: 34px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--emerald);
+  box-shadow: 0 6px 20px rgba(6, 70, 52, 0.08);
+}
+
+.avatar {
+  flex-shrink: 0;
+  width: 110px;
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--emerald-dark), var(--emerald));
+  border: 3px solid var(--gold-light);
+  font-family: var(--serif);
+  font-size: 52px;
+  color: #ffffff;
+}
+
+.profile-main {
+  flex: 1;
+  min-width: 260px;
+}
+
+.profile-main h3 {
+  margin-bottom: 18px;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 34px;
+  color: var(--emerald-dark);
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 18px 30px;
+}
+
+.info-grid dt {
+  margin-bottom: 2px;
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.info-grid dd {
+  font-size: 15px;
+  word-break: break-all;
+}
+
+/* ===== Tabel ===== */
+.table-wrap {
+  overflow-x: auto;
+  background: #ffffff;
+  border: 1px solid var(--line);
+}
+
+.tbl {
+  width: 100%;
+  min-width: 680px;
+  border-collapse: collapse;
+}
+
+.tbl th {
+  padding: 14px 16px;
+  text-align: left;
+  background: var(--emerald-light);
+  border-bottom: 2px solid var(--emerald);
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--emerald-dark);
+}
+
+.tbl td {
+  padding: 14px 16px;
+  font-size: 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.tbl tr:last-child td {
+  border-bottom: none;
+}
+
+/* ===== Status ===== */
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border: 1px solid;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.st-processing { color: #8a6512; background: #fbf3dc; border-color: #e6cf8d; }
+.st-in-production { color: #0a6b4f; background: #e7f5ef; border-color: #b7dccd; }
+.st-shipped { color: #064634; background: #cfeadf; border-color: #8fcab2; }
+.st-completed { color: #ffffff; background: #0a6b4f; border-color: #0a6b4f; }
+
+/* ===== Admin ===== */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.stat {
+  padding: 26px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--emerald);
+  box-shadow: 0 6px 20px rgba(6, 70, 52, 0.06);
+}
+
+.stat b {
+  display: block;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 36px;
+  color: var(--emerald-dark);
+}
+
+.stat span {
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.status-select {
+  padding: 8px;
+  background: #ffffff;
+  color: var(--ink);
+  border: 1px solid var(--emerald);
+  font-family: var(--sans);
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding: 40px 16px 60px;
+  }
+}
+
+/* ===== Label status pembayaran dan pembatalan ===== */
+.st-cancelled { color: #6b6b6b; background: #efefef; border-color: #d2d2d2; }
+.pay-paid { color: #064634; background: #cfeadf; border-color: #8fcab2; }
+.pay-unpaid { color: #8a6512; background: #fbf3dc; border-color: #e6cf8d; }
+
+/* ===== Label status pembayaran dan pembatalan ===== */
+.st-cancelled { color: #6b6b6b; background: #efefef; border-color: #d2d2d2; }
+.pay-paid { color: #064634; background: #cfeadf; border-color: #8fcab2; }
+.pay-unpaid { color: #8a6512; background: #fbf3dc; border-color: #e6cf8d; }
+
+/* ===== Perbaikan tabel pesanan ===== */
+.tbl-wide { min-width: 1000px; }
+.tbl .sub { display: block; font-size: 12px; color: var(--muted); }
+.tbl .daftar-item { margin: 0; padding: 0; list-style: none; }
+.tbl .daftar-item li { margin-bottom: 2px; }
+.status-select:disabled { opacity: 0.55; cursor: not-allowed; }
+
+/* ===== Label status ===== */
+.st-cancelled { color: #6b6b6b; background: #efefef; border-color: #d2d2d2; }
+.pay-paid { color: #064634; background: #cfeadf; border-color: #8fcab2; }
+.pay-unpaid { color: #8a6512; background: #fbf3dc; border-color: #e6cf8d; }
+
+/* ===== Kelola produk ===== */
+.prod-toolbar { margin-bottom: 12px; }
+
+.btn-admin {
+  padding: 12px 26px;
+  background: var(--emerald);
+  color: #ffffff;
+  border: 1px solid var(--emerald);
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.btn-admin:hover { background: var(--emerald-dark); }
+.btn-admin:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn-batal {
+  padding: 12px 26px;
+  background: #ffffff;
+  color: var(--emerald);
+  border: 1px solid var(--emerald);
+  font-family: var(--sans);
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.prod-note {
+  min-height: 20px;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.prod-form-wrap {
+  margin-bottom: 24px;
+  padding: 26px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--emerald);
+  box-shadow: 0 6px 20px rgba(6, 70, 52, 0.08);
+}
+
+.prod-form-wrap h3 {
+  margin-bottom: 16px;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 26px;
+  color: var(--emerald-dark);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 20px;
+}
+
+.form-grid .lebar { grid-column: 1 / -1; }
+
+.form-grid label,
+.form-grid .lbl {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.form-grid input[type="text"],
+.form-grid input[type="number"],
+.form-grid select,
+.form-grid textarea {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  font-family: var(--sans);
+  font-size: 14px;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+}
+
+.form-grid input:focus,
+.form-grid select:focus,
+.form-grid textarea:focus {
+  outline: none;
+  border-color: var(--emerald);
+}
+
+.cek-ukuran {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 6px;
+}
+
+.form-grid .cek-ukuran label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+}
+
+.cek-ukuran input { accent-color: var(--emerald); }
+
+.preview {
+  display: block;
+  width: 90px;
+  height: 120px;
+  margin-top: 10px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+}
+
+.prod-msg {
+  min-height: 20px;
+  margin: 12px 0 4px;
+  font-size: 13px;
+  color: #c62828;
+}
+
+.form-aksi { display: flex; gap: 12px; margin-top: 8px; }
+
+.thumb {
+  width: 55px;
+  height: 65px;
+  object-fit: cover;
+  object-position: center;
+  background: var(--emerald-light);
+  display: block;
+}
+
+.aksi { white-space: nowrap; }
+
+.btn-kecil {
+  padding: 6px 12px;
+  margin-right: 4px;
+  background: #ffffff;
+  color: var(--emerald);
+  border: 1px solid var(--emerald);
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.btn-kecil:hover { background: var(--emerald); color: #ffffff; }
+.btn-kecil.bahaya { color: #b3261e; border-color: #b3261e; }
+.btn-kecil.bahaya:hover { background: #b3261e; color: #ffffff; }
+
+.baris-nonaktif { opacity: 0.6; }
+.stok-rendah { color: #b3261e; font-weight: 600; }
+
+@media (max-width: 700px) {
+  .form-grid { grid-template-columns: 1fr; }
+}
+
+/* Tabel khusus kelola produk */
+.tbl-produk {
+  width: 100%;
+  table-layout: fixed;
+}
+
+.tbl-produk td {
+  padding: 10px;
+  vertical-align: middle;
+}
+
+.tbl-produk th {
+  padding: 14px 10px;
+}
+
+.tbl-produk .kolom-gambar {
+  width: 80px;
+}
+
+.tbl-produk .kolom-produk {
+  width: 23%;
+}
+
+.tbl-produk .kolom-aksi {
+  width: 130px;
+}
