@@ -34,29 +34,23 @@
 ## Struktur Folder
 
 ```
-fazira-maison/
-├── frontend/
-│   ├── index.php, auth.php, home.php, product.php
-│   ├── cart.php, profile.php, admin.php
-│   ├── css/
-│   ├── js/
-│   └── assets/              (gambar hero, foto produk, foto unggahan)
-├── backend/
-│   ├── config/
-│   │   ├── database.example.php
-│   │   └── database.php     (dibuat sendiri, tidak ada di GitHub)
-│   ├── api/                 (endpoint PHP: login, produk, keranjang, checkout, admin)
-│   └── index.php
+FAZIRA-MAISON/
+├── api/                 (backend: endpoint PHP untuk login, produk, keranjang, checkout, admin)
+├── config/
+│   └── db.php           (koneksi database)
+├── css/
 ├── database/
-│   ├── database.sql
-│   └── README.md
+│   └── database.sql
+├── images/              (gambar hero dan foto produk)
+├── js/
 ├── screenshots/
-├── README.md
-└── .gitignore
+│   └── screenshots_db/
+├── index.php, auth.php, home.php, product.php
+├── cart.php, profile.php, admin.php
+└── README.md
 ```
-## Ralat
-Tapi kalo pake struktur di atas otomatis harus ada source code yang diganti, soalnya beda pemangggilan, kalo gak diganti jadinya error, akhirnya tetep pake struktur awal.
-Setiap yang pake bahasa PHP itu backend, setiap yang pake bahasa HTML itu frontend. Lebih tepatnya untuk jajaran backend disimpen di API, kalo frontend disimpen di folder utama
+
+Halaman dan tampilan (frontend) disimpan di folder utama beserta folder `css/`, `js/`, dan `images/`, sedangkan endpoint backend disimpan di folder `api/`.
 
 ## Cara Instalasi dan Menjalankan Aplikasi
 
@@ -65,8 +59,8 @@ Setiap yang pake bahasa PHP itu backend, setiap yang pake bahasa HTML itu fronte
 3. Jalankan Apache di XAMPP dan pastikan PostgreSQL berjalan. Aktifkan `extension=pdo_pgsql` dan `extension=pgsql` di `php.ini` (hapus tanda `;`), lalu restart Apache.
 4. Buat database kosong bernama `fazira_maison` di pgAdmin.
 5. Import `database/database.sql` lewat Query Tool pgAdmin. Ganti `ISI_SANDI_DI_SINI` dengan sandi pilihan sebelum menjalankan.
-6. Salin `backend/config/database.example.php` menjadi `backend/config/database.php`, lalu isi `$DB_PASS` dengan sandi yang sama.
-7. Buka `http://localhost/fazira-maison/frontend/index.php` di browser.
+6. Buka `config/db.php`, lalu isi `$DB_PASS` dengan sandi yang sama.
+7. Buka `http://localhost/fazira-maison/index.php` di browser.
 
 Akun demo: admin `admin@fazira.com` dengan sandi `admin123`. Akun pelanggan dibuat lewat menu Sign Up.
 
